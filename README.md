@@ -41,4 +41,4 @@
 
 ---
 
-> ✅ **Stamp 4 Visa** — Full work authorisation in Ireland | Available immediately
+> ✅ **Stamp 4**  Full work authorisation in Ireland 
